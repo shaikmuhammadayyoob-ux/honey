@@ -1,0 +1,10 @@
+{
+  "name": "honey-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix honey-website/frontend run dev",
+    "build": "npm --prefix honey-website/frontend run build",
+    "backend": "npm --prefix honey-website/backend run dev",
+    "install:all": "npm --prefix honey-website/frontend install && npm --prefix honey-website/backend install"
+  }
+}
